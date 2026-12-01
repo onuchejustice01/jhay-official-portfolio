@@ -1,4 +1,6 @@
 import './style.css'
+import AOS from 'aos'
+import 'aos/dist/aos.css'
 
 
 // for menu toggle button and nav bar
@@ -27,21 +29,21 @@ const projects = [
   {
     name: "Nutri Track",
     description: "Nutrition & Wellness Platform",
-    image: "/public/nutritrack-prev.png",
+    image: "/nutritrack-prev.png",
     live: "https://jhay-nutri-track.vercel.app/",
     github: "https://github.com/onuchejustice01/justice-nutri-track-landing-page"
   },
   {
     name: "Bliss Analytics",
     description: "Data Analytics Dashboard",
-    image: "/public/blissanalytics-prev.png",
+    image: "/blissanalytics-prev.png",
     live: "https://bliss-analytics.vercel.app/",
     github: "https://github.com/onuchejustice01/bliss-analytic-landing-page"
   },
   {
     name: "Afro Learn",
     description: "Online Learning Platform",
-    image: "/public/afrolearn-prev.png",
+    image: "/afrolearn-prev.png",
     live: "https://afro-learn-ten.vercel.app/",
     github: "https://github.com/onuchejustice01/Afrolearn-landing-page"
   },
@@ -308,7 +310,7 @@ updateProjectsCarousel();
 
 // <!--for animation of the afro learning page -->
 AOS.init({
-    duration: 1600,
+    duration: 1700,
     once: false,
     offset: 100,
 
