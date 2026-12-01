@@ -1,28 +1,49 @@
 import './style.css'
 
 
+// for menu toggle button and nav bar
+
+const menuBtn = document.querySelector('#menu-btn');
+const mobileMenu = document.querySelector('#mobile-menu');
+
+menuBtn.addEventListener('click', () => {
+  mobileMenu.classList.toggle('hidden');
+
+  const isOpen = !mobileMenu.classList.contains('hidden');
+
+  menuBtn.setAttribute('aria-expanded', isOpen);
+});
+
+// Close menu when a link is clicked
+mobileMenu.querySelectorAll('a').forEach((link) => {
+  link.addEventListener('click', () => {
+    mobileMenu.classList.add('hidden');
+    menuBtn.setAttribute('aria-expanded', 'false');
+  });
+});
+
 // js for projects scrolling
 const projects = [
   {
     name: "Nutri Track",
     description: "Nutrition & Wellness Platform",
-    image: "/assets/nutri-track.png",
-    live: "YOUR_NUTRI_TRACK_LIVE_URL",
-    github: "YOUR_NUTRI_TRACK_GITHUB_URL"
+    image: "/public/nutritrack-prev.png",
+    live: "https://jhay-nutri-track.vercel.app/",
+    github: "https://github.com/onuchejustice01/justice-nutri-track-landing-page"
   },
   {
     name: "Bliss Analytics",
     description: "Data Analytics Dashboard",
-    image: "/assets/bliss-analytics.png",
-    live: "YOUR_BLISS_LIVE_URL",
-    github: "YOUR_BLISS_GITHUB_URL"
+    image: "/public/blissanalytics-prev.png",
+    live: "https://bliss-analytics.vercel.app/",
+    github: "https://github.com/onuchejustice01/bliss-analytic-landing-page"
   },
   {
     name: "Afro Learn",
     description: "Online Learning Platform",
-    image: "/assets/afro-learn.png",
-    live: "YOUR_AFRO_LEARN_LIVE_URL",
-    github: "YOUR_AFRO_LEARN_GITHUB_URL"
+    image: "/public/afrolearn-prev.png",
+    live: "https://afro-learn-ten.vercel.app/",
+    github: "https://github.com/onuchejustice01/Afrolearn-landing-page"
   },
   {
     name: "Project Four",
@@ -282,3 +303,13 @@ projectsCarousel.addEventListener("touchend", (event) => {
 });
 
 updateProjectsCarousel();
+
+
+
+// <!--for animation of the afro learning page -->
+AOS.init({
+    duration: 1600,
+    once: false,
+    offset: 100,
+
+});
