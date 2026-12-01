@@ -7,6 +7,286 @@
     <title>jhay-official-portfolio-project</title>
   </head>
   <body>
+    <header class="relative overflow-hidden bg-[#020817] text-white">
+
+  <!-- Background glow -->
+  <div class="pointer-events-none absolute -left-40 top-20 h-[600px] w-[600px] rounded-full bg-[#0066FF]/15 blur-[160px]"></div>
+
+  <!-- Navbar -->
+  <nav class="relative z-50 mx-auto flex max-w-7xl items-center justify-between px-6 py-7 lg:px-12">
+
+    <!-- Logo -->
+    <a href="#" class="text-2xl font-bold tracking-tight">
+      Justice<span class="text-[#0066FF]">.</span>
+    </a>
+
+    <!-- Desktop navigation -->
+    <div class="hidden items-center gap-10 md:flex">
+      <a href="#about" class="text-sm text-gray-400 transition hover:text-white">About</a>
+      <a href="#skills" class="text-sm text-gray-400 transition hover:text-white">Skills</a>
+      <a href="#projects" class="text-sm text-gray-400 transition hover:text-white">Projects</a>
+      <a href="#contact" class="text-sm text-gray-400 transition hover:text-white">Contact</a>
+    </div>
+
+    <!-- Desktop button -->
+    <a
+      href="#contact"
+      class="hidden rounded-full border border-[#0066FF]/50 px-7 py-3 text-sm font-semibold transition hover:bg-[#0066FF] md:inline-flex"
+    >
+      Let's Talk
+    </a>
+
+    <!-- Mobile menu button -->
+    <button
+      id="menu-btn"
+      class="flex h-11 w-11 items-center justify-center rounded-xl border border-white/10 bg-white/5 md:hidden"
+      aria-label="Open navigation menu"
+      aria-expanded="false"
+    >
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        class="h-6 w-6"
+        fill="none"
+        viewBox="0 0 24 24"
+        stroke="currentColor"
+        stroke-width="1.8"
+      >
+        <path stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h16"/>
+      </svg>
+    </button>
+
+    <!-- Mobile navigation -->
+    <div
+      id="mobile-menu"
+      class="absolute left-6 right-6 top-20 hidden rounded-2xl border border-white/10 bg-[#07152F] p-6 shadow-2xl md:hidden"
+    >
+      <div class="flex flex-col gap-5">
+        <a href="#about" class="text-gray-300 transition hover:text-white">About</a>
+        <a href="#skills" class="text-gray-300 transition hover:text-white">Skills</a>
+        <a href="#projects" class="text-gray-300 transition hover:text-white">Projects</a>
+        <a href="#contact" class="text-gray-300 transition hover:text-white">Contact</a>
+
+        <a
+          href="#contact"
+          class="mt-2 rounded-full bg-[#0066FF] px-6 py-3 text-center text-sm font-semibold transition hover:bg-blue-700"
+        >
+          Let's Talk
+        </a>
+      </div>
+    </div>
+
+  </nav>
+
+  <!-- Hero section -->
+  <section class="relative mx-auto grid max-w-7xl items-center gap-16 px-6 pb-24 pt-16 md:pb-32 md:pt-24 lg:grid-cols-2 lg:px-12">
+
+    <!-- Hero content -->
+    <div class="relative z-10">
+
+      <!-- Availability badge -->
+      <div class="mb-8 inline-flex items-center gap-3 rounded-full border border-white/10 bg-white/[0.04] px-4 py-2">
+        <span class="relative flex h-2.5 w-2.5">
+          <span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-blue-400 opacity-75"></span>
+          <span class="relative inline-flex h-2.5 w-2.5 rounded-full bg-blue-500"></span>
+        </span>
+
+        <span class="text-xs font-medium tracking-wide text-gray-300">
+          Available for opportunities
+        </span>
+      </div>
+
+      <!-- Heading -->
+      <h1 class="max-w-2xl text-5xl font-bold leading-[1.1] tracking-tight sm:text-6xl lg:text-7xl">
+        Building digital
+        <span class="block text-[#0066FF]">experiences</span>
+        that make a difference.
+      </h1>
+
+      <!-- Description -->
+      <p class="mt-7 max-w-xl text-base leading-8 text-[#B8C2D6] sm:text-lg">
+        I'm Justice, a full-stack developer passionate about creating
+        clean, responsive, and user-friendly websites that bring ideas
+        to life.
+      </p>
+
+      <!-- Buttons -->
+      <div class="mt-10 flex flex-col gap-4 sm:flex-row">
+
+        <a
+          href="#projects"
+          class="inline-flex items-center justify-center gap-3 rounded-full bg-[#0066FF] px-8 py-4 text-sm font-semibold text-white transition hover:-translate-y-1 hover:bg-blue-700"
+        >
+          Explore My Work
+
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            class="h-4 w-4"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke="currentColor"
+            stroke-width="2"
+          >
+            <path stroke-linecap="round" stroke-linejoin="round" d="M7 17 17 7M7 7h10v10"/>
+          </svg>
+        </a>
+
+        <a
+          href="/assets/justice-cv.pdf"
+          download
+          class="inline-flex items-center justify-center gap-3 rounded-full border border-white/15 px-8 py-4 text-sm font-semibold text-white transition hover:border-[#0066FF] hover:bg-white/5"
+        >
+          Download CV
+
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            class="h-4 w-4"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke="currentColor"
+            stroke-width="1.8"
+          >
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v12m0 0 4-4m-4 4-4-4M5 17v3h14v-3"/>
+          </svg>
+        </a>
+
+      </div>
+
+      <!-- Social links -->
+      <!-- Social links -->
+<div class="mt-12 flex flex-wrap items-center gap-5">
+
+  <span class="text-xs font-medium uppercase tracking-[0.2em] text-gray-500">
+    Find me on
+  </span>
+
+  <!-- GitHub -->
+  <a
+    href="https://github.com/onuchejustice01"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="GitHub"
+    class="text-gray-400 transition duration-300 hover:-translate-y-1 hover:text-[#0066FF]"
+  >
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      class="h-6 w-6"
+      fill="currentColor"
+      viewBox="0 0 24 24"
+    >
+      <path d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.56.1.76-.24.76-.54v-2.1c-3.1.68-3.76-1.32-3.76-1.32-.5-1.29-1.23-1.63-1.23-1.63-1.01-.69.08-.68.08-.68 1.12.08 1.71 1.15 1.71 1.15.99 1.7 2.6 1.21.92.1-.72.39-1.21.71-1.49-2.47-.28-5.07-1.24-5.07-5.52 0-1.22.44-2.21 1.15-2.99-.12-.28-.5-1.42.11-2.95 0 0 .94-.3 3.06 1.14a10.6 10.6 0 0 1 5.57 0c2.12-1.44 3.06-1.14 3.06-1.14.61 1.53.23 2.67.11 2.95.72.78 1.15 1.77 1.15 2.99 0 4.29-2.61 5.24-5.09 5.52.4.35.76 1.03.76 2.08v3.08c0 .3.2.65.77.54A11.1 11.1 0 0 0 12 .9Z"/>
+    </svg>
+  </a>
+
+  <!-- LinkedIn -->
+  <a
+    href="https://linkedin.com/in/yourusername"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="LinkedIn"
+    class="text-gray-400 transition duration-300 hover:-translate-y-1 hover:text-[#0066FF]"
+  >
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      class="h-6 w-6"
+      fill="currentColor"
+      viewBox="0 0 24 24"
+    >
+      <path d="M20.45 2H3.55A1.55 1.55 0 0 0 2 3.55v16.9A1.55 1.55 0 0 0 3.55 22h16.9A1.55 1.55 0 0 0 22 20.45V3.55A1.55 1.55 0 0 0 20.45 2ZM8 19H5V9h3v10ZM6.5 7.7a1.75 1.75 0 1 1 0-3.5 1.75 1.75 0 0 1 0 3.5ZM19 19h-3v-4.87c0-1.16-.02-2.65-1.62-2.65-1.62 0-1.87 1.27-1.87 2.57V19h-3V9h2.88v1.37h.04a3.16 3.16 0 0 1 2.85-1.57c3.05 0 3.62 2.01 3.62 4.63V19Z"/>
+    </svg>
+  </a>
+
+  <!-- Instagram -->
+  <a
+    href="https://instagram.com/yourusername"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Instagram"
+    class="text-gray-400 transition duration-300 hover:-translate-y-1 hover:text-[#0066FF]"
+  >
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      class="h-6 w-6"
+      fill="currentColor"
+      viewBox="0 0 24 24"
+    >
+      <path d="M7.5 2h9A5.5 5.5 0 0 1 22 7.5v9a5.5 5.5 0 0 1-5.5 5.5h-9A5.5 5.5 0 0 1 2 16.5v-9A5.5 5.5 0 0 1 7.5 2Zm0 2A3.5 3.5 0 0 0 4 7.5v9A3.5 3.5 0 0 0 7.5 20h9a3.5 3.5 0 0 0 3.5-3.5v-9A3.5 3.5 0 0 0 16.5 4h-9ZM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6Zm5.5-3a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3Z"/>
+    </svg>
+  </a>
+
+  <!-- Twitter / X -->
+  <a
+    href="https://x.com/yourusername"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="X (Twitter)"
+    class="text-gray-400 transition duration-300 hover:-translate-y-1 hover:text-[#0066FF]"
+  >
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      class="h-6 w-6"
+      fill="currentColor"
+      viewBox="0 0 24 24"
+    >
+      <path d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3l-4.9-7.2L5.7 22H2.5l7.3-8.4L1.8 2h6.5l4.4 6.6L18.9 2Zm-1.1 18h1.7L7.3 3.9H5.5L17.8 20Z"/>
+    </svg>
+  </a>
+
+</div>
+
+    </div>
+
+    <!-- Hero image -->
+    <div class="relative mx-auto w-full max-w-md lg:max-w-lg">
+
+      <!-- Portrait glow -->
+      <div class="absolute inset-10 rounded-full bg-[#0066FF]/20 blur-[100px]"></div>
+
+      <!-- Portrait frame -->
+      <div class="relative overflow-hidden rounded-[2rem] border border-white/10 bg-gradient-to-br from-[#07152F] to-[#020817] p-3">
+
+        <div class="relative overflow-hidden rounded-[1.5rem]">
+
+          <img
+            src="./src/images/founder3-img.PNG"
+            alt="Justice, full-stack developer"
+            class="h-[520px] w-full object-cover object-top sm:h-[620px] lg:h-[650px]"
+          />
+
+          <!-- Image overlay -->
+          <div class="absolute inset-0 bg-gradient-to-t from-[#020817]/80 via-transparent to-transparent"></div>
+
+          <!-- Image caption -->
+          <div class="absolute bottom-6 left-6">
+            <p class="text-xs font-medium uppercase tracking-[0.2em] text-blue-300">
+              Full-stack Developer
+            </p>
+
+            <p class="mt-2 text-xl font-semibold text-white">
+              Turning ideas into reality.
+            </p>
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- Floating badge -->
+      <div class="absolute -left-5 top-16 hidden rounded-2xl border border-white/10 bg-[#07152F]/90 px-5 py-4 shadow-xl backdrop-blur-xl sm:block">
+        <p class="text-xs text-gray-400">Currently focused on</p>
+        <p class="mt-1 text-sm font-semibold text-white">Full-stack Development</p>
+      </div>
+
+      <!-- Floating badge -->
+      <div class="absolute -right-4 bottom-16 hidden rounded-2xl border border-white/10 bg-[#07152F]/90 px-5 py-4 shadow-xl backdrop-blur-xl sm:block">
+        <p class="text-xs text-gray-400">My approach</p>
+        <p class="mt-1 text-sm font-semibold text-white">Clean & Responsive</p>
+      </div>
+
+    </div>
+
+  </section>
+
+</header>
   
     <script type="module" src="/src/main.js"></script>
   </body>
