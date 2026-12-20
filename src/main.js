@@ -50,8 +50,8 @@ const projects = [
   {
     name: "Jhay's Blog",
     description: "Full-Stack Technology Blog",
-    image: "/jhays-blog.png",
-    live: "https://jhay-blog.vercel.app",
+    image: "/jhays-blog.jpg",
+    live: "https://jhay-blog-bovb.vercel.app",
     github: "https://github.com/onuchejustice01/jhay-blog.git "
   },
   {
