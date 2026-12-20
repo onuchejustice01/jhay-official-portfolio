@@ -48,16 +48,16 @@ const projects = [
     github: "https://github.com/onuchejustice01/Afrolearn-landing-page"
   },
   {
-    name: "Project Four",
-    description: "Web Application",
-    image: "/assets/project-4.png",
-    live: "#",
-    github: "#"
+    name: "Jhay's Blog",
+    description: "Full-Stack Technology Blog",
+    image: "/jhays-blog.png",
+    live: "https://jhay-blog.vercel.app",
+    github: "https://github.com/onuchejustice01/jhay-blog.git "
   },
   {
     name: "Project Five",
     description: "Web Application",
-    image: "/assets/project-5.png",
+    image: "/",
     live: "#",
     github: "#"
   },
